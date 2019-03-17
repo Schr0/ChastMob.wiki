@@ -1,5 +1,3 @@
-# ★ChastMob
-
 ![](https://dl.dropboxusercontent.com/s/xv6oupnwciex4tb/mod_chastmob.png)
 
 「チェスト？いいえ、チャストです。」
