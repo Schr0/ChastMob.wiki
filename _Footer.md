@@ -1,1 +1,1 @@
-[◆ Top ◆](https://github.com/Schr0/ChastMob/wiki)
+[◆ Top ◆](https://github.com/Schr0/ChastMob/wiki#%E6%A6%82%E8%A6%81)
